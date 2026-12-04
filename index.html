@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Watchora</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Watchora</a>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Watch Your Favorite Videos</h1>
+      <p>সব ভিডিও এক জায়গায় দেখুন</p>
+      <div class="search">
+        <input id="search" type="search" placeholder="ভিডিও খুঁজুন..." aria-label="ভিডিও খুঁজুন">
+        <button id="searchBtn">Search</button>
+      </div>
+    </section>
+    <section id="videos" class="videos" aria-live="polite">
+      <div class="empty"><h2>ভিডিও লোড হচ্ছে...</h2></div>
+    </section>
+  </main>
+  <div id="player" class="player hidden">
+    <button id="closePlayer" class="close" aria-label="বন্ধ করুন">×</button>
+    <div id="playerContent" class="player-content"></div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

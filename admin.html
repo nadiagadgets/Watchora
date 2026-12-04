@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Watchora Admin</title>
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <main class="wrap">
+    <a class="brand" href="/">Watchora</a>
+    <section id="loginBox" class="panel">
+      <h1>Admin Login</h1>
+      <input id="password" type="password" placeholder="Admin password">
+      <button id="login">Login</button>
+      <p id="loginMessage" class="message"></p>
+    </section>
+    <section id="adminBox" class="panel hidden">
+      <h1>ভিডিও যোগ করুন</h1>
+      <form id="addForm">
+        <label>ভিডিও URL</label>
+        <input id="videoUrl" type="url" placeholder="https://example.com/video.mp4" required>
+        <label>Thumbnail URL</label>
+        <input id="thumbnailUrl" type="url" placeholder="https://example.com/image.jpg" required>
+        <button type="submit">ভিডিও যোগ করুন</button>
+      </form>
+      <p id="message" class="message"></p>
+      <h2>ভিডিও তালিকা</h2>
+      <div id="list"></div>
+      <button id="logout" class="secondary">Logout</button>
+    </section>
+  </main>
+  <script src="/admin.js"></script>
+</body>
+</html>
